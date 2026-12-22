@@ -65,7 +65,7 @@ h1 em{font-style:normal;color:var(--accent)}
 h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.25;margin:0 0 10px}
 .sub{color:var(--ink-2);max-width:760px;margin:0 0 32px}
 .grid{display:grid;grid-template-columns:1fr;gap:18px}
-@media(min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}#services .grid{grid-template-columns:repeat(2,1fr)}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
 .alt .card{background:var(--bg)}
 .card h3{font-family:var(--display);font-weight:800;font-size:21px;margin:0 0 8px}
@@ -108,14 +108,15 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
 
 <main>
   <div class="wrap hero">
-    <span class="badge">زايور | محتوى وإعلانات للمتاجر السعودية</span>
-    <h1>عشان منتجك <em>ينباع</em>: محتوى يوقف التمرير، وإعلانات تُقاس بالمبيعات</h1>
-    <p class="lead">ندير المحتوى ونكتب سكربتات الفيديو القصير ونشرف على الإعلانات الممولة في سناب شات وتيك توك، مع تقارير أرقام واضحة تساعدك تعرف: أي إعلان يستمر، وأي إعلان يتوقف، ولماذا.</p>
+    <span class="badge">لمتاجر سعودية تبيع أصلاً… وميزانية إعلانها تتسرب</span>
+    <h1>كل يوم تصرف على الإعلان. وكل يوم تسأل: <em>وين الطلبات؟</em></h1>
+    <p class="reassure" style="font-size:17px;font-weight:700;color:var(--accent-ink)">زايور — عشان منتجك ينباع</p>
+    <p class="lead">المشكلة غالباً مو في منتجك، في أول 3 ثواني من فيديوك. نكتب لك 3 زوايا بيع مختلفة لنفس المنتج، نصمم منشوراتك وصورك، ونديرها إعلانات سناب وتيك توك، ونوقف الخاسر قبل ما ياكل الميزانية. وكل أسبوع يوصلك تقرير من صفحة واحدة: صرفنا كم، رجع كم، وش بنغيّر الأسبوع الجاي.</p>
     <div class="cta">
-      <a class="btn" href="mailto:aboaglah96@gmail.com?subject=طلب%20تدقيق%20متجر">اطلب تدقيقًا لمتجرك</a>
+      <a class="btn" href="mailto:aboaglah96@gmail.com?subject=طلب%20تدقيق%20متجر">أرسل رابط متجرك، ونقول لك وين التسرب</a>
       <a class="btn secondary" href="#method">شوف طريقة العمل</a>
     </div>
-    <p class="reassure">للمتاجر الإلكترونية السعودية التي تبيع أصلاً. نبدأ بتدقيق قصير، وإذا لم تكن الأرقام مناسبة نقول لك ذلك من البداية.</p>
+    <p class="reassure">تدقيق مجاني قصير. إذا ما لقينا تسرباً يستاهل، نقول لك: لا تصرف معنا.</p>
     <div class="hero-card" aria-label="أرقام قناة سوالف سوق حتى 21 ديسمبر 2026">
       <p class="card-title">دليل عملي من قناتنا «سوالف سوق» — حتى 21 ديسمبر 2026</p>
       <div class="nums">
@@ -142,7 +143,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
   <section class="section" id="services">
     <div class="wrap">
       <h2>الخدمات</h2>
-      <p class="sub">ثلاث خدمات مترابطة، لأن الفيديو الجيد بلا توزيع لا يبيع، والإعلان بلا محتوى مقنع يحرق الميزانية.</p>
+      <p class="sub">أربع خدمات مترابطة، لأن الفيديو الجيد بلا توزيع لا يبيع، والإعلان بلا محتوى مقنع يحرق الميزانية.</p>
       <div class="grid">
         <article class="card">
           <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A3330A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
@@ -155,6 +156,10 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);f
         <article class="card">
           <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A3330A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
           <h3>إعلانات ممولة وتقارير</h3><p>حملات سناب شات وتيك توك مع تتبع للنتائج، وقراءة أسبوعية للأرقام وتقرير شهري بقرار واضح للخطوة التالية.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A3330A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/></svg></div>
+          <h3>منشورات وصور للميديا</h3><p>تصاميم منشورات وصور منتجات بهوية متجرك، جاهزة للنشر والإعلان، بتباين يوقف العين لا يزحمها.</p>
         </article>
       </div>
     </div>
